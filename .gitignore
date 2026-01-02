@@ -1,16 +1,13 @@
-# Environment & secrets
+# Environment file
 .env
-.env.*
-cookies.json
 
-# Virtual environment
-.venv/
-venv/
+# Node.js dependencies
+node_modules/
 
-# Python cache
+# Python cache (if any)
 __pycache__/
 *.pyc
+*.pyo
 
-# Data & output files
-*.json
-*.png
+# Logs
+*.log
